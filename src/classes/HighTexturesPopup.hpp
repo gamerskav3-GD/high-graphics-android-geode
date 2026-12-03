@@ -16,7 +16,7 @@ public:
         {"2.2074", {"https://github.com/Weebifying/gd-textures/releases/download/2.2074/2.2074.zip", "https://files.catbox.moe/buykym.zip", "https://archive.org/download/2.2074/2.2074.zip"}},
         {"2.208", {"https://github.com/Weebifying/gd-textures/releases/download/2.208/2.208.zip", "https://files.catbox.moe/jndvgj.zip", "https://archive.org/download/2.208/2.208.zip"}},
         {"2.2081", {"https://github.com/Weebifying/gd-textures/releases/download/2.2081/2.2081.zip", "https://files.catbox.moe/dn3ce1.zip", "https://archive.org/download/2.2081/2.2081.zip"}},
-        {"2.2091", {"https://github.com/Weebifying/gd-textures/releases/download/2.2091/2.2091.zip"}}
+        {"2.2091", {"https://github.com/gamerskav3-GD/2.2091-texture-high-texture-in-Android/releases/download/2.2091/2.2091.zip"}}
     };
 
     float m_downloadPercentage = 0.f;
